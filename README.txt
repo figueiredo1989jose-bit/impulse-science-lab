@@ -1,0 +1,2 @@
+IMPULSE SCIENCE LAB V1.3
+Décompresser puis héberger tous les fichiers dans le même dossier sur un hébergement statique HTTPS (par exemple GitHub Pages). Ouvrir le site dans Safari sur iPhone > Partager > Sur l’écran d’accueil. Le mode hors ligne nécessite une première visite en ligne et un service worker actif. Les données restent locales à cette origine. Le fichier HTML autonome est destiné à un navigateur; la visionneuse peut limiter JavaScript. Le zoom d’accessibilité reste autorisé. Illustrations de maquette, non validées anatomiquement.
